@@ -107,14 +107,14 @@ class Config:
         "VN": "vi", "BR": "pt", "NA": "en", "TW": "zh",
     }
 
-    BRAND = "Ꭺᴊᴀʏ"
-    PASSWORD_PREFIX = "Ajay"
+    BRAND = "𝙰𝚢𝚊𝚗𝚘𝚔𝚘𝚓𝚒"
+    PASSWORD_PREFIX = "𝙰𝚢𝚊𝚗𝚘𝚔𝚘𝚓𝚒"
     PASSWORD_TOTAL_LEN = 16
-    NICK_PREFIX = "Ꭺᴊᴀʏ"
+    NICK_PREFIX = "𝙰𝚢𝚊𝚗𝚘𝚔𝚘𝚓𝚒"
 
     # Bio & 7-Step Equip defaults (AJAY branded)
-    BIO_TEXT = "[b]IG:[FF3333]@whyalw4ys.ajay.[00BFFF]TG:@AjayyyOfficial"
-    BIO_FALLBACKS = ["AJAY", "Free Fire"]
+    BIO_TEXT = "[b]IG:[FF3333]@whyalw4ys.ayanokoji.[00BFFF]TG:@ayanokajii"
+    BIO_FALLBACKS = ["AYANOKOJI", "Free Fire"]
     EMOTE_ID = 909000001
     NEWBIE_ROLE_ID = 3
     PROFICIENCY_AVATAR_ID = 102000007
@@ -776,7 +776,7 @@ _SUPERSCRIPT_MAP = {
     "0": "\u2070", "1": "\u00b9", "2": "\u00b2", "3": "\u00b3", "4": "\u2074",
     "5": "\u2075", "6": "\u2076", "7": "\u2077", "8": "\u2078", "9": "\u2079",
 }
-_NAME_BASE = "Ꭺᴊᴀʏ"
+_NAME_BASE = "𝙰𝚢𝚊𝚗𝚘𝚔𝚘𝚓𝚒"
 _NAME_LEN = 12  # 6 base chars + 6 superscript digits
 
 
